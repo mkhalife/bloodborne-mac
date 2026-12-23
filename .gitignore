@@ -33,6 +33,7 @@ patches.json
 # Editors and macOS
 .vscode/
 .DS_Store
+CLAUDE.local.md
 
 # The launcher's app icons (tracked despite *.png above)
 !launcher/src-tauri/icons/*.png
