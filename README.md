@@ -112,7 +112,7 @@ more, so this is where the project stands:
 | [PS4 user data](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/layers/user-data.md) | `░░░░░░░░░░░░░░░░░░░░` 0% | Developer switch only |
 | [PS4 textures and memory](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/layers/textures-memory.md) | `░░░░░░░░░░░░░░░░░░░░` 0% | Engine texture lifetimes tracked, default on macOS (opt-in on iOS); pixels still copied |
 | [The PS4's C and file libraries](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/layers/c-libraries.md) | `██████████████████░░` 94% | Functions recompiled; opt-in with the library |
-| [x86 memory ordering](https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/layers/memory-ordering.md) | `████░░░░░░░░░░░░░░░░` 20% | Accesses made plain by `BB_RECOMP_TSO=stack` (opt-in, `strict` default); only arm64 needs this layer |
+| [x86 memory ordering](https://github.com/bloodborne-native/bloodborne-recomp/blob/main/docs/layers/memory-ordering.md) | `█████░░░░░░░░░░░░░░░` 28% | Accesses made plain by `BB_RECOMP_TSO=stack` (opt-in, `strict` default); only arm64 needs this layer |
 | [The PS4 executable](https://github.com/bloodborne-native/bloodborne-runtime/blob/main/docs/layers/executable.md) | `░░░░░░░░░░░░░░░░░░░░` 0% | The game still starts from it |
 
 What each number counts: [the PS4 layers](docs/ROADMAP.md#the-ps4-layers).
